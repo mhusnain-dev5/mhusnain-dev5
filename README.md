@@ -1,6 +1,6 @@
 # Muhammad Husnain
 
-## Senior Full Stack Software Engineer
+## Full Stack Software Engineer
 
 I build and ship full-stack web applications and SaaS products across React, Next.js, Angular, Node.js, TypeScript, PostgreSQL, MongoDB and Firebase.
 
@@ -88,4 +88,3 @@ AI and LLM integrations
 
 - LinkedIn: https://linkedin.com/in/muhammad-husnain-full-stack-engineer
 - Email: m.husnain.dev5@gmail.com
-- Portfolio: [NEEDS MY INPUT]
