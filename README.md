@@ -1,90 +1,46 @@
 # Muhammad Husnain
 
-## Full Stack Software Engineer
+**Full Stack Software Engineer** · Lahore, Pakistan
 
-I build and ship full-stack web applications and SaaS products across React, Next.js, Angular, Node.js, TypeScript, PostgreSQL, MongoDB and Firebase.
+I build web applications and SaaS products with React, Next.js, Angular, Node.js and TypeScript. I have about four years of software engineering experience and I am looking for a full-time role.
 
-My work covers frontend and backend development, REST APIs, authentication and RBAC, payments, real-time features, cloud deployment, CI/CD, and AI integrations.
+[LinkedIn](https://linkedin.com/in/muhammad-husnain-full-stack-engineer) · [Email](mailto:m.husnain.dev5@gmail.com)
 
-## Core Engineering
+## About
 
-- Frontend: React, Next.js, Angular,JavaScript,TypeScript
-- Backend: Node.js, Express.js, REST APIs, Firebase Cloud Functions
-- Data: PostgreSQL, MongoDB, Firestore, Firebase Realtime Database
-- Authentication: Firebase Auth, JWT, OAuth 2.0, OIDC, Keycloak, RBAC
-- Cloud / DevOps: GCP, Firebase, Docker, Kubernetes, GitHub Actions, Vercel
-- AI / Integrations: Gemini, Claude, Vertex AI, Python, embeddings, semantic search
-- Payments / Real-time: Stripe, WebSockets, Socket.io
-- Testing: Vitest
+My work spans frontend and backend development: REST APIs, authentication and role-based access, payments, real-time features and AI integrations. Most of it is client work delivered through my employer, so the source code is private.
 
-## Selected Work
+## Public project
 
-### GlobalInsight.ai
+### [AI Songwriting Studio](https://github.com/mhusnain-dev5/Ai-SongWriting-Studio)
 
-AI market intelligence SaaS that collects signals from Reddit, YouTube and news, then processes and ranks customer pain points.
+Generates song lyrics and music production prompts, with accounts, usage credits and saved history. [Live app](https://ai-song-writing-studio.vercel.app/)
 
-Engineering areas:
-- Next.js and TypeScript frontend
-- Node.js and PostgreSQL backend
-- Python processing pipelines
-- Gemini and Claude analysis
-- Firebase authentication
-- Stripe credit-based billing
-- Background processing and real-time progress
+`Next.js` `TypeScript` `Supabase` `PostgreSQL` `Groq`
 
+- Server-side AI calls, so the API key never reaches the browser
+- Input validation and authentication checks on both generation endpoints
+- Credits charged through a database function after a successful generation
 
-### FinJobsly
+## Client work (private source)
 
-AI-powered hiring platform with candidate, employer and admin workflows.
+**AI market intelligence SaaS**: collects signals from Reddit, YouTube and news, then ranks customer pain points.
+Next.js, Node.js, PostgreSQL, Python, Gemini, Claude, Stripe
 
-Engineering areas:
-- React and TypeScript
-- Node.js and Firebase
-- Firestore and Realtime Database
-- Role-based access control
-- Stripe subscriptions and credits
-- Vertex AI embeddings and semantic job matching
+**AI hiring platform**: candidate, employer and admin workflows with semantic job matching.
+React, TypeScript, Node.js, Firebase, Vertex AI, Stripe
 
+**Multi-vendor commerce platform**: customer ordering, vendor operations, payments and delivery.
+Next.js, TypeScript, Firebase, Stripe, WebSockets, Google Maps
 
-### QuickPantri
+**Enterprise case management system**: Angular workflows with identity integration.
+Angular, RxJS, PostgreSQL, Keycloak, OAuth 2.0 / OIDC, Vitest
 
-Multi-vendor B2B/B2C commerce platform covering customer ordering, vendor workflows, administration, payments and delivery operations.
+## Skills
 
-Engineering areas:
-- Next.js, React and TypeScript
-- Firebase
-- Stripe
-- WebSockets
-- Google Maps API
-- Docker and GitHub Actions
-
-
-### VeriBraid CSM
-
-Enterprise case management platform with Angular-based workflows and identity integration.
-
-Engineering areas:
-- Angular and TypeScript
-- RxJS
-- Keycloak
-- OAuth 2.0 / OIDC
-- Twilio MFA
-- PostgreSQL
-- Vitest
-- REST API integration
-
-
-## What I Work On
-
-Full-stack application development  
-API and backend development  
-Authentication and authorization  
-SaaS workflows and billing  
-Real-time systems  
-Cloud deployment and CI/CD  
-AI and LLM integrations  
-
-## Connect
-
-- LinkedIn: https://linkedin.com/in/muhammad-husnain-full-stack-engineer
-- Email: m.husnain.dev5@gmail.com
+- **Frontend:** React, Next.js, Angular, TypeScript, JavaScript
+- **Backend:** Node.js, Express, REST APIs, Python
+- **Databases:** PostgreSQL, MongoDB, Firestore
+- **Cloud and DevOps:** GCP, Firebase, Vercel, Docker, GitHub Actions
+- **Authentication and integrations:** OAuth 2.0 / OIDC, Keycloak, Stripe, LLM APIs
+- **Testing:** Vitest
